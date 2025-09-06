@@ -1,0 +1,15 @@
+/Users/maziifeanyichukwu/Desktop/ProductCatalog/ProductCatalog.Application/bin/Debug/net8.0/ProductCatalog.Application.deps.json
+/Users/maziifeanyichukwu/Desktop/ProductCatalog/ProductCatalog.Application/bin/Debug/net8.0/ProductCatalog.Application.dll
+/Users/maziifeanyichukwu/Desktop/ProductCatalog/ProductCatalog.Application/bin/Debug/net8.0/ProductCatalog.Application.pdb
+/Users/maziifeanyichukwu/Desktop/ProductCatalog/ProductCatalog.Application/bin/Debug/net8.0/ProductCatalog.Domain.dll
+/Users/maziifeanyichukwu/Desktop/ProductCatalog/ProductCatalog.Application/bin/Debug/net8.0/ProductCatalog.Domain.pdb
+/Users/maziifeanyichukwu/Desktop/ProductCatalog/ProductCatalog.Application/obj/Debug/net8.0/ProductCatalog.Application.csproj.AssemblyReference.cache
+/Users/maziifeanyichukwu/Desktop/ProductCatalog/ProductCatalog.Application/obj/Debug/net8.0/ProductCatalog.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/maziifeanyichukwu/Desktop/ProductCatalog/ProductCatalog.Application/obj/Debug/net8.0/ProductCatalog.Application.AssemblyInfoInputs.cache
+/Users/maziifeanyichukwu/Desktop/ProductCatalog/ProductCatalog.Application/obj/Debug/net8.0/ProductCatalog.Application.AssemblyInfo.cs
+/Users/maziifeanyichukwu/Desktop/ProductCatalog/ProductCatalog.Application/obj/Debug/net8.0/ProductCatalog.Application.csproj.CoreCompileInputs.cache
+/Users/maziifeanyichukwu/Desktop/ProductCatalog/ProductCatalog.Application/obj/Debug/net8.0/ProductC.224523BD.Up2Date
+/Users/maziifeanyichukwu/Desktop/ProductCatalog/ProductCatalog.Application/obj/Debug/net8.0/ProductCatalog.Application.dll
+/Users/maziifeanyichukwu/Desktop/ProductCatalog/ProductCatalog.Application/obj/Debug/net8.0/refint/ProductCatalog.Application.dll
+/Users/maziifeanyichukwu/Desktop/ProductCatalog/ProductCatalog.Application/obj/Debug/net8.0/ProductCatalog.Application.pdb
+/Users/maziifeanyichukwu/Desktop/ProductCatalog/ProductCatalog.Application/obj/Debug/net8.0/ref/ProductCatalog.Application.dll
